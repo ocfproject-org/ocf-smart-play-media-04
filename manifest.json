@@ -1,0 +1,56 @@
+{
+  "assets": {
+    "original-OCF-BOD-012": {
+      "bytes": 87985676,
+      "sha256": "2907f8f9983392039d22fe4836a737a296a1bc0966c8d579133c4dd54a93ebaf",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-BOD-012---Sex-Drive---en-US---Mike---Original-Voice---v0.3.0-f0d29cdbda5c.flac"
+    },
+    "original-OCF-COG-002": {
+      "bytes": 84225439,
+      "sha256": "12bf092b4f52aae921b03febfc7ba826d167e3596eae3dea02cc63616193d38e",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-COG-002---Mental-Calculation---en-US---Mike---Original-Voice---v0.3.0-2eea8f1fe7dd.flac"
+    },
+    "original-OCF-EMG-002": {
+      "bytes": 91620206,
+      "sha256": "d04f232affaf7f9d896ecb35b060b5a7b555082037ed7788807a16b6eff448da",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-EMG-002---Toxic-Exposure-Response---en-US---Mike---Original-Voice---v0.3.0-c3bac0ecf2c1.flac"
+    },
+    "original-OCF-EMO-001": {
+      "bytes": 75645701,
+      "sha256": "5a4cb25ccb832ac46c29747138d3642e380216484534f0dda99b81858fb640e3",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-EMO-001---Let-Go---en-US---Mike---Original-Voice---v0.3.0-5ff9529611e1.flac"
+    },
+    "original-OCF-EMO-002": {
+      "bytes": 83093030,
+      "sha256": "60f4d3dc7033c86f07b0a8f5f7f1ca582f667e34a6f8ad40b0026dd2a7a86d81",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-EMO-002---Offload---en-US---Mike---Original-Voice---v0.3.0-1ff5c5f7b7dd.flac"
+    },
+    "original-OCF-EXP-005": {
+      "bytes": 86218308,
+      "sha256": "38df8e54dca101cd092a155de169c86a04387da1f1ea863a400d1a31a091238d",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-EXP-005---Clear-Zone---en-US---Mike---Original-Voice---v0.3.0-cedda48afc1f.flac"
+    },
+    "original-OCF-FND-006": {
+      "bytes": 73768773,
+      "sha256": "d4d0c050ecb08078f13c6070f4e3f8c4a0f3b26756320c2311d6fe82f6697b20",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-FND-006---Release---en-US---Mike---Original-Voice---v0.3.0-3c970bdea1b1.flac"
+    },
+    "original-OCF-PRF-002": {
+      "bytes": 77746185,
+      "sha256": "7c40e91350ec21fdb44b6f2770913574c1ca8dc40651be629894ffb8f8098714",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-PRF-002---Inner-Power---en-US---Mike---Original-Voice---v0.3.0-20a536836c8e.flac"
+    },
+    "original-OCF-PRF-003": {
+      "bytes": 79610780,
+      "sha256": "a788d1c945c34f8ed722aa0c689a1a6cb30758851e844f35faa5919454813808",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-PRF-003---Coordination---en-US---Mike---Original-Voice---v0.3.0-428506b503f8.flac"
+    },
+    "original-OCF-SLP-001": {
+      "bytes": 81473599,
+      "sha256": "b74ab2fd2f9181bd3913b9ca61f9cc6b1c665537fd024f5b37c2248cf0a321ee",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-SLP-001---Restorative-Sleep---en-US---Mike---Original-Voice---v0.3.0-f293f3555bc2.flac"
+    }
+  },
+  "route": "v0.3.0",
+  "schema": 1
+}
